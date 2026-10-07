@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopZone — Vanilla SPA</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <header>
+    <a href="#/" class="logo">ShopZone</a>
+    <nav>
+      <a href="#/">Home</a>
+      <a href="#/shop">Shop</a>
+      <a href="#/contact">Contact</a>
+      <a href="#/cart">Cart <span id="cart-count" class="cart-badge">0</span></a>
+      <span id="auth-nav-link"></span>
+    </nav>
+  </header>
+
+  <main id="app-root">
+    <!-- Router Viewports Inject Here -->
+  </main>
+
+  <!-- Modular Scripts -->
+  <script src="state.js"></script>
+  <script src="views.js"></script>
+  <script src="router.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
